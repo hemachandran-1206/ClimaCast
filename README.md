@@ -178,57 +178,13 @@ Navigate to `http://localhost:5173/` in your browser.
 
 ---
 
-## 🚀 Future Roadmap
 
-- [ ] Hourly forecast breakdown
-- [ ] Temperature unit toggle (°C / °F)
-- [ ] Weather alerts & notifications
-- [ ] Recent search history
-- [ ] Dark mode toggle
-- [ ] PWA support for offline access
-- [ ] Weather maps integration
-- [ ] Multi-city bookmark/favorites
 
----
-
-## 📸 Screenshots
-
-> _Screenshots will be added soon. Below are the expected views:_
-
-| View | Description |
-|------|-------------|
-| **Search Screen** | Clean search input with city name suggestions |
-| **Current Weather** | Weather card with temperature, humidity, wind, and dynamic gradient background |
-| **5-Day Forecast** | Horizontal scroll with daily weather icons and temperatures |
-| **Loading State** | Animated spinner while fetching data |
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to open an issue or submit a pull request.
-
-1. Fork the repository
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
----
 
 ## 📝 License
 
 This project is open source and available under the [MIT License](LICENSE).
 
----
-
-## 🙏 Acknowledgements
-
-- [OpenWeatherMap](https://openweathermap.org/) for providing free weather data APIs
-- [shadcn/ui](https://ui.shadcn.com/) for beautiful, accessible UI primitives
-- [Framer Motion](https://www.framer.com/motion/) for buttery-smooth animations
-- [Tailwind CSS](https://tailwindcss.com/) for the utility-first styling approach
-- [Vite](https://vitejs.dev/) for the fast, modern build tooling
 
 ---
 
